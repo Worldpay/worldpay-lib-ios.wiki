@@ -1,1 +1,1 @@
-Welcome to the worldpay-lib-ios wiki! - Test
+Welcome to the worldpay-lib-ios wiki!
